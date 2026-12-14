@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://boucle-du-bois-barrat.github.io/sitemap.xml
